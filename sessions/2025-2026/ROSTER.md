@@ -1,7 +1,7 @@
 # Georgia General Assembly — 2025-2026
 
 _Auto-generated from [votega.org](https://votega.org) — do not edit by hand._  
-_Session roster frozen at sine die from 2026-11-21T15:11:08.479447+00:00 · 56 Senators, 180 Representatives._
+_Session roster frozen at sine die from 2026-12-10T23:48:43.114887+00:00 · 56 Senators, 180 Representatives._
 
 > Machine-readable: [`members.json`](members.json) / [`members.csv`](members.csv). Roll-call votes for this session: [`votes.csv`](votes.csv) (full records in [`votes.json`](votes.json)). Voting scorecard (party unity + participation): [`scorecard.csv`](scorecard.csv) (full records in [`scorecard.json`](scorecard.json)).
 
