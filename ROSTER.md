@@ -1,7 +1,7 @@
 # Georgia General Assembly — current roster (session 2025_26)
 
 _Auto-generated from [votega.org](https://votega.org) — do not edit by hand._  
-_Last updated 2026-12-15T03:18:27.098199+00:00 · 56 Senators, 180 Representatives (current, live roster for session `2025_26`). Prior bienniums are archived under [`sessions/`](sessions)._
+_Last updated 2026-12-16T02:51:50.441599+00:00 · 56 Senators, 180 Representatives (current, live roster for session `2025_26`). Prior bienniums are archived under [`sessions/`](sessions)._
 
 > Machine-readable: [`data/all.json`](data/all.json) / [`data/members.csv`](data/members.csv). Current session's votes and past sessions: see [`latest.json`](latest.json) and [`sessions/`](sessions). Derived voting scorecard (party unity + participation): [`scorecard-latest.json`](scorecard-latest.json).
 
@@ -138,7 +138,7 @@ _Last updated 2026-12-15T03:18:27.098199+00:00 · 56 Senators, 180 Representativ
 | 66 | [Kimberly Alexander](https://www.votega.org/ga-legislators/kimberly-alexander-house-66/) | Democratic | 404-656-7859 | [site](https://www.legis.ga.gov/members/house/806) |
 | 67 | [Lydia Glaize](https://www.votega.org/ga-legislators/lydia-glaize-house-67/) | Democratic | 404-656-0116 | [site](https://www.legis.ga.gov/members/house/5031) |
 | 68 | [Derrick Jackson](https://www.votega.org/ga-legislators/derrick-jackson-house-68/) | Democratic | 404-656-7859 | [site](https://www.legis.ga.gov/members/house/4891) |
-| 69 | [Debra Bazemore](https://www.votega.org/ga-legislators/debra-bazemore-house-69/) | Democratic | 404-656-0202 | [site](https://www.legis.ga.gov/members/house/4890) |
+| 69 | [Debra Bazemore](https://www.votega.org/ga-legislators/debra-bazemore-house-69/) | Democratic | 404-656-6373 | [site](https://www.legis.ga.gov/members/house/4890) |
 | 70 | [Lynn Smith](https://www.votega.org/ga-legislators/lynn-smith-house-70/) | Republican | 404-656-7149 | [site](https://www.legis.ga.gov/members/house/212) |
 | 71 | [Jutt Howard](https://www.votega.org/ga-legislators/jutt-howard-house-71/) | Republican | 404-656-0177 | [site](https://www.legis.ga.gov/members/house/5073) |
 | 72 | [David Huddleston](https://www.votega.org/ga-legislators/david-huddleston-house-72/) | Republican | 404-656-0325 | [site](https://www.legis.ga.gov/members/house/5033) |
