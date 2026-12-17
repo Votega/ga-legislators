@@ -1,7 +1,7 @@
 # Georgia General Assembly — current roster (session 2025_26)
 
 _Auto-generated from [votega.org](https://votega.org) — do not edit by hand._  
-_Last updated 2026-12-16T17:51:20.262149+00:00 · 56 Senators, 180 Representatives (current, live roster for session `2025_26`). Prior bienniums are archived under [`sessions/`](sessions)._
+_Last updated 2026-12-17T14:03:25.106186+00:00 · 56 Senators, 180 Representatives (current, live roster for session `2025_26`). Prior bienniums are archived under [`sessions/`](sessions)._
 
 > Machine-readable: [`data/all.json`](data/all.json) / [`data/members.csv`](data/members.csv). Current session's votes and past sessions: see [`latest.json`](latest.json) and [`sessions/`](sessions). Derived voting scorecard (party unity + participation): [`scorecard-latest.json`](scorecard-latest.json).
 
